@@ -190,7 +190,6 @@ body {
         inset 0 0 30px rgba(0, 0, 0, 0.3);
     width: 100%;
     max-width: 520px;
-    /* Важно для позиционирования оверлеев */
     overflow: hidden;
 }
 
@@ -213,7 +212,6 @@ body {
     transition: transform 0.2s, background 0.2s, border-color 0.2s;
     position: relative;
     overflow: hidden;
-    /* Для анимации размытия */
     will-change: transform, filter;
 }
 
@@ -241,7 +239,6 @@ body {
     }
 }
 
-/* Класс для появления нового символа после остановки */
 .cell.landed {
     animation: landBounce 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
@@ -319,6 +316,35 @@ body {
     100% {
         transform: translateY(0) rotate(360deg);
         opacity: 1;
+    }
+}
+
+/* Оверлей SUPER MODE */
+.super-mode-overlay {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #ffeb3b;
+    text-shadow: 0 0 10px #ff0000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 5;
+    animation: superPulse 1s infinite;
+}
+.super-mode-overlay.active {
+    opacity: 1;
+}
+@keyframes superPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
     }
 }
 
@@ -766,7 +792,7 @@ body {
     .btn-spin {
         width: 70px;
         height: 70px;
-        order: 2; /* Спин по центру или справа */
+        order: 2;
     }
 
     .btn-auto {
@@ -784,6 +810,11 @@ body {
     }
     .candy {
         font-size: 2rem;
+    }
+
+    .super-mode-overlay {
+        font-size: 1.2rem;
+        top: -40px;
     }
 }
 
