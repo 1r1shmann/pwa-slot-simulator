@@ -1,0 +1,27 @@
+{
+    "name": "Sweet Bonanza 1000 — Эмулятор",
+    "short_name": "SweetBonanza",
+    "description": "Развлекательный эмулятор слота. Без реальных денег.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "theme_color": "#ff3d8b",
+    "background_color": "#ff6b9d",
+    "lang": "ru-RU",
+    "categories": ["games", "entertainment"],
+    "icons": [
+        {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%23ff3d8b'/><text x='50%25' y='55%25' font-size='120' text-anchor='middle' dominant-baseline='middle'>🍭</text></svg>",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%23ff3d8b'/><text x='50%25' y='55%25' font-size='320' text-anchor='middle' dominant-baseline='middle'>🍭</text></svg>",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
